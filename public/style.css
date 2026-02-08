@@ -1,0 +1,37 @@
+.resaltado{
+    font-weight: bold;
+    background-color: yellow   ;
+    padding: 5px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Estas son las clases que tu Helper está generando */
+.color-red {
+    color: red;
+    font-weight: bold;
+}
+
+.color-yellow {
+    color: orange;
+    font-weight: bold;
+}
+
+.color-green {
+    color: green;
+    font-weight: bold;
+}
+
+.project-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.priority-high { color: red; font-weight: bold; }
+.priority-medium { color: orange; }
+.priority-low { color: blue; }
